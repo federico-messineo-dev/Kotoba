@@ -1,0 +1,206 @@
+[
+  {
+    "id": "verbo-piano",
+    "livello": 1,
+    "titolo": "Una frase, un verbo",
+    "schema": "[V]",
+    "italiano": "[V].",
+    "slots": [
+      { "ruolo": "V", "tipo": "verbo", "esempio": "taberu" }
+    ],
+    "pezzo": null,
+    "parole": [],
+    "nota": "Un verbo da solo, in forma piana, è già una frase: «Taberu» = «Mangio»."
+  },
+  {
+    "id": "nome-desu",
+    "livello": 1,
+    "titolo": "A è B",
+    "schema": "[N] desu",
+    "italiano": "È [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" }
+    ],
+    "pezzo": null,
+    "parole": [
+      { "id": "desu", "romaji": "desu", "kana": "です", "descrizione": "copula gentile: «è»" }
+    ],
+    "nota": "La frase più semplice per dire come stanno le cose. です rende la frase gentile."
+  },
+  {
+    "id": "verbo-no",
+    "livello": 2,
+    "titolo": "Domanda informale",
+    "schema": "[V] no",
+    "italiano": "[V]? (informale)",
+    "slots": [
+      { "ruolo": "V", "tipo": "verbo", "esempio": "taberu" }
+    ],
+    "pezzo": "no-domanda",
+    "parole": [],
+    "nota": "の in fondo trasforma un verbo in una domanda tra amici: «Taberu no?» = «Mangi?»."
+  },
+  {
+    "id": "nome-desu-ka",
+    "livello": 2,
+    "titolo": "Domanda gentile",
+    "schema": "[N] desu ka",
+    "italiano": "È [N]?",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" }
+    ],
+    "pezzo": "ka",
+    "parole": [
+      { "id": "desu", "romaji": "desu", "kana": "です", "descrizione": "copula gentile: «è»" }
+    ],
+    "nota": "か alla fine fa la domanda. Il tono sale, la frase resta gentile."
+  },
+  {
+    "id": "nome-desu-ne",
+    "livello": 2,
+    "titolo": "Conferma",
+    "schema": "[N] desu ne",
+    "italiano": "È [N], vero?",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" }
+    ],
+    "pezzo": "ne",
+    "parole": [
+      { "id": "desu", "romaji": "desu", "kana": "です", "descrizione": "copula gentile: «è»" }
+    ],
+    "nota": "ね cerca un «sì» dall'altra persona: «Mizu desu ne» = «È acqua, vero?»."
+  },
+  {
+    "id": "nome-no-nome",
+    "livello": 3,
+    "titolo": "Di chi è",
+    "schema": "[N] no [N]",
+    "italiano": "Il [N] di [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "sensei" },
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "hon" }
+    ],
+    "pezzo": "no-possesso",
+    "parole": [],
+    "nota": "の collega due nomi: «sensei no hon» = «il libro dell'insegnante»."
+  },
+  {
+    "id": "nome-mo",
+    "livello": 3,
+    "titolo": "Anche",
+    "schema": "[N] mo",
+    "italiano": "Anche [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" }
+    ],
+    "pezzo": "mo",
+    "parole": [],
+    "nota": "も aggiunge: «Mizu mo» = «Anche l'acqua»."
+  },
+  {
+    "id": "nome-wa-nome-desu",
+    "livello": 4,
+    "titolo": "Il tema",
+    "schema": "[N] wa [N] desu",
+    "italiano": "Quanto a [N], è [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "kore" },
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" }
+    ],
+    "pezzo": "wa",
+    "parole": [
+      { "id": "desu", "romaji": "desu", "kana": "です", "descrizione": "copula gentile: «è»" }
+    ],
+    "nota": "は dice di cosa parli: «Kore wa mizu desu» = «Questo è acqua»."
+  },
+  {
+    "id": "nome-wa-aggettivo-desu",
+    "livello": 4,
+    "titolo": "Com'è",
+    "schema": "[N] wa [Adj] desu",
+    "italiano": "[N] è [Adj].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" },
+      { "ruolo": "Adj", "tipo": "aggettivo", "esempio": "oishii" }
+    ],
+    "pezzo": "wa",
+    "parole": [
+      { "id": "desu", "romaji": "desu", "kana": "です", "descrizione": "copula gentile: «è»" }
+    ],
+    "nota": "Un nome, は, un aggettivo e です: «Mizu wa oishii desu» = «L'acqua è buona»."
+  },
+  {
+    "id": "nome-o-kudasai",
+    "livello": 5,
+    "titolo": "Per favore",
+    "schema": "[N] o kudasai",
+    "italiano": "[N], per favore.",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" }
+    ],
+    "pezzo": "o",
+    "parole": [
+      { "id": "kudasai", "romaji": "kudasai", "kana": "ください", "descrizione": "per favore" }
+    ],
+    "nota": "を segna la cosa che chiedi: «Mizu o kudasai» = «Acqua, per favore»."
+  },
+  {
+    "id": "nome-ni-ikimasu",
+    "livello": 5,
+    "titolo": "Vado a",
+    "schema": "[N] ni ikimasu",
+    "italiano": "Vado a [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "gakkou" }
+    ],
+    "pezzo": "ni",
+    "parole": [
+      { "id": "ikimasu", "romaji": "ikimasu", "kana": "いきます", "descrizione": "andare (gentile)" }
+    ],
+    "nota": "に indica la destinazione: «Gakkou ni ikimasu» = «Vado a scuola»."
+  },
+  {
+    "id": "nome-de-verbo",
+    "livello": 6,
+    "titolo": "Dove succede",
+    "schema": "[N] de [V]",
+    "italiano": "[V] a/in [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "ie" },
+      { "ruolo": "V", "tipo": "verbo", "esempio": "taberu" }
+    ],
+    "pezzo": "de",
+    "parole": [],
+    "nota": "で dice dove avviene l'azione: «Ie de taberu» = «Mangio a casa»."
+  },
+  {
+    "id": "nome-to-nome",
+    "livello": 6,
+    "titolo": "Con, e",
+    "schema": "[N] to [N]",
+    "italiano": "[N] e [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "mizu" },
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "sushi" }
+    ],
+    "pezzo": "to",
+    "parole": [],
+    "nota": "と unisce due cose o due persone: «Mizu to sushi» = «Acqua e sushi»."
+  },
+  {
+    "id": "nome-ga-suki-desu",
+    "livello": 6,
+    "titolo": "Mi piace",
+    "schema": "[N] ga suki desu",
+    "italiano": "Mi piace [N].",
+    "slots": [
+      { "ruolo": "N", "tipo": "sostantivo", "esempio": "sushi" }
+    ],
+    "pezzo": "ga",
+    "parole": [
+      { "id": "suki", "romaji": "suki", "kana": "すき", "descrizione": "mi piace" },
+      { "id": "desu", "romaji": "desu", "kana": "です", "descrizione": "copula gentile: «è»" }
+    ],
+    "nota": "Con が, non を: la cosa che ti piace è il soggetto. «Sushi ga suki desu» = «Mi piace il sushi»."
+  }
+]

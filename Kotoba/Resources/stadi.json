@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "nome": "Due pezzi",
+    "pezzi": []
+  },
+  {
+    "id": 2,
+    "nome": "Il finale",
+    "pezzi": [
+      { "id": "ne", "kana": "ね", "descrizione": "cerca conferma, «vero?»" },
+      { "id": "yo", "kana": "よ", "descrizione": "afferma con forza, «guarda che…»" },
+      { "id": "ka", "kana": "か", "descrizione": "fa una domanda" },
+      { "id": "no-domanda", "kana": "の", "descrizione": "domanda informale a fine frase, come in «nani yatten no»" }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Mio e anche",
+    "pezzi": [
+      { "id": "no-possesso", "kana": "の", "descrizione": "collega due cose: «watashi no»" },
+      { "id": "mo", "kana": "も", "descrizione": "anche" }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Il tema",
+    "pezzi": [
+      { "id": "wa", "kana": "は", "descrizione": "dice di cosa sto parlando" }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "L'azione",
+    "pezzi": [
+      { "id": "o", "kana": "を", "descrizione": "segna la cosa su cui agisco" },
+      { "id": "ni", "kana": "に", "descrizione": "verso dove, a che ora, a chi" }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Dove e con chi",
+    "pezzi": [
+      { "id": "de", "kana": "で", "descrizione": "dove succede l'azione, con che mezzo" },
+      { "id": "to", "kana": "と", "descrizione": "con, e" },
+      { "id": "ga", "kana": "が", "descrizione": "segna chi o cosa fa o è" }
+    ]
+  }
+]

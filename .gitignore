@@ -1,0 +1,20 @@
+# Build generati da Xcode e dagli script di test
+.build/
+.build-device/
+.build-test/
+.build-tests/
+DerivedData/
+build/
+
+# Stati personali di Xcode
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# File di sistema
+.DS_Store
+
+# Video di prova in locale
+*.mov
+*.mp4

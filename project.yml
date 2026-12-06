@@ -1,0 +1,72 @@
+name: Kotoba
+options:
+  bundleIdPrefix: it.fredstudio
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+  developmentLanguage: it
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    CURRENT_PROJECT_VERSION: "10"
+    MARKETING_VERSION: "0.10"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: MVLFK35YPD
+    ENABLE_USER_SCRIPT_SANDBOXING: true
+targets:
+  Kotoba:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: Kotoba
+    info:
+      path: Kotoba/Info.plist
+      properties:
+        CFBundleDisplayName: Kotoba
+        CFBundleShortVersionString: "0.10"
+        CFBundleVersion: "10"
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        NSMicrophoneUsageDescription: "Kotoba usa il microfono per registrare la tua voce e ascoltare un suono giapponese."
+        NSLocalNetworkUsageDescription: "Kotoba usa la rete locale per parlare con il router AI che tieni sul tuo Mac."
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSSpeechRecognitionUsageDescription: "Kotoba usa il riconoscimento vocale di iOS per trasformare il suono che hai in testa nella frase giapponese."
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: it.fredstudio.kotoba
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_NAME: Kotoba
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: false
+    dependencies: []
+  KotobaTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: KotobaTests
+    dependencies:
+      - target: Kotoba
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: it.fredstudio.kotoba.tests
+        GENERATE_INFOPLIST_FILE: true
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  Kotoba:
+    build:
+      targets:
+        Kotoba: all
+        KotobaTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - name: KotobaTests

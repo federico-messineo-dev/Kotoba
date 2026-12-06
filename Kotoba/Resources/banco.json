@@ -1,0 +1,546 @@
+[
+  {
+    "romaji": "ē?",
+    "kana": "えー",
+    "significato": "eh?!",
+    "livello": 1,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sō desu ne",
+    "kana": "そうですね",
+    "significato": "già, è vero / vediamo…",
+    "livello": 1,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sō sō sō",
+    "kana": "そうそうそう",
+    "significato": "esatto, esatto!",
+    "livello": 1,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sō ka",
+    "kana": "そうか",
+    "significato": "ah, capisco",
+    "livello": 1,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "naruhodo",
+    "kana": "なるほど",
+    "significato": "ah, ecco / ora capisco",
+    "livello": 1,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "hē",
+    "kana": "へえ",
+    "significato": "ah sì? / interessante",
+    "livello": 1,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "un",
+    "kana": "うん",
+    "significato": "sì (informale)",
+    "livello": 1,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "ūn",
+    "kana": "ううん",
+    "significato": "no (informale)",
+    "livello": 1,
+    "situazione": 4,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yatta",
+    "kana": "やった",
+    "significato": "evviva! ce l'ho fatta",
+    "livello": 1,
+    "situazione": 3,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yoshi",
+    "kana": "よし",
+    "significato": "bene! si parte",
+    "livello": 1,
+    "situazione": 6,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "wakatta",
+    "kana": "わかった",
+    "significato": "ho capito / ok",
+    "livello": 2,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "wakaranai",
+    "kana": "わからない",
+    "significato": "non capisco / non lo so",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "shinjirarenai",
+    "kana": "しんじられない",
+    "significato": "non ci credo / incredibile",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sugoi",
+    "kana": "すごい",
+    "significato": "che forte! incredibile",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "uso",
+    "kana": "うそ",
+    "significato": "non è vero! / bugia",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "hontō",
+    "kana": "ほんとう",
+    "significato": "davvero?",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "masaka",
+    "kana": "まさか",
+    "significato": "non è possibile!",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "nani",
+    "kana": "なに",
+    "significato": "cosa?!",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yabai",
+    "kana": "やばい",
+    "significato": "accidenti! / pazzesco",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "kakkoii",
+    "kana": "かっこいい",
+    "significato": "che figo",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "tsuyoi",
+    "kana": "つよい",
+    "significato": "forte (potente)",
+    "livello": 2,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "matte",
+    "kana": "まって",
+    "significato": "aspetta!",
+    "livello": 2,
+    "situazione": 7,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yamete",
+    "kana": "やめて",
+    "significato": "smettila!",
+    "livello": 2,
+    "situazione": 4,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "kuso",
+    "kana": "くそ",
+    "significato": "dannazione! (volgare)",
+    "livello": 2,
+    "situazione": 4,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "daijōbu",
+    "kana": "だいじょうぶ",
+    "significato": "tutto bene / non preoccuparti",
+    "livello": 2,
+    "situazione": 3,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yokatta",
+    "kana": "よかった",
+    "significato": "meno male / che bello",
+    "livello": 2,
+    "situazione": 3,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "ohayō",
+    "kana": "おはよう",
+    "significato": "buongiorno (informale)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "arigatō",
+    "kana": "ありがとう",
+    "significato": "grazie",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "dō itashimashite",
+    "kana": "どういたしまして",
+    "significato": "prego (risposta a «grazie»)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "gomen",
+    "kana": "ごめん",
+    "significato": "scusa (informale)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sumimasen",
+    "kana": "すみません",
+    "significato": "scusi / mi scusi",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "itadakimasu",
+    "kana": "いただきます",
+    "significato": "buon appetito (prima di mangiare)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "gochisōsama",
+    "kana": "ごちそうさま",
+    "significato": "grazie per il pasto (dopo aver mangiato)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "tadaima",
+    "kana": "ただいま",
+    "significato": "sono a casa / sono tornato",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "okaeri",
+    "kana": "おかえり",
+    "significato": "bentornato",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "ittekimasu",
+    "kana": "いってきます",
+    "significato": "esco (vado e torno)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "itterasshai",
+    "kana": "いってらっしゃい",
+    "significato": "buona giornata (a chi esce)",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "oyasumi",
+    "kana": "おやすみ",
+    "significato": "buonanotte",
+    "livello": 3,
+    "situazione": 5,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "ganbatte",
+    "kana": "がんばって",
+    "significato": "dai, forza!",
+    "livello": 3,
+    "situazione": 6,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yappari",
+    "kana": "やっぱり",
+    "significato": "lo sapevo / come pensavo",
+    "livello": 4,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "mada mada",
+    "kana": "まだまだ",
+    "significato": "ancora lontano / non ancora",
+    "livello": 4,
+    "situazione": 6,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "shikata ga nai",
+    "kana": "しかたがない",
+    "significato": "non c'è niente da fare",
+    "livello": 4,
+    "situazione": 8,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "yare yare",
+    "kana": "やれやれ",
+    "significato": "mamma mia / che seccatura",
+    "livello": 4,
+    "situazione": 8,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sasuga",
+    "kana": "さすが",
+    "significato": "come previsto / che classe",
+    "livello": 4,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "nani yatten no",
+    "kana": "なにやってんの",
+    "significato": "ma che stai facendo?",
+    "livello": 4,
+    "situazione": 7,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "dō shita no",
+    "kana": "どうしたの",
+    "significato": "che è successo? / che hai?",
+    "livello": 4,
+    "situazione": 7,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "dō iu koto",
+    "kana": "どういうこと",
+    "significato": "che vuol dire?",
+    "livello": 4,
+    "situazione": 7,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "nani sore",
+    "kana": "なにそれ",
+    "significato": "che roba è? / ma che dici?",
+    "livello": 4,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "zettai",
+    "kana": "ぜったい",
+    "significato": "assolutamente",
+    "livello": 4,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "mochiron",
+    "kana": "もちろん",
+    "significato": "certo / ovviamente",
+    "livello": 4,
+    "situazione": 2,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "ikuzo",
+    "kana": "いくぞ",
+    "significato": "si parte! / andiamo!",
+    "livello": 4,
+    "situazione": 6,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "taihen da",
+    "kana": "たいへんだ",
+    "significato": "che guaio!",
+    "livello": 4,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "nandemo nai",
+    "kana": "なんでもない",
+    "significato": "niente, non è niente",
+    "livello": 4,
+    "situazione": 3,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "akiramenai",
+    "kana": "あきらめない",
+    "significato": "non mi arrendo",
+    "livello": 5,
+    "situazione": 6,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "mō dame da",
+    "kana": "もうだめだ",
+    "significato": "è finita / non ce la faccio più",
+    "livello": 5,
+    "situazione": 8,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "sonna koto nai yo",
+    "kana": "そんなことないよ",
+    "significato": "ma no, non è vero",
+    "livello": 5,
+    "situazione": 4,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "ore ni makasete",
+    "kana": "おれにまかせて",
+    "significato": "lascia fare a me",
+    "livello": 5,
+    "situazione": 6,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "zettai ni yurusanai",
+    "kana": "ぜったいにゆるさない",
+    "significato": "non te la perdonerò mai",
+    "livello": 5,
+    "situazione": 4,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "daisuki",
+    "kana": "だいすき",
+    "significato": "mi piaci un sacco / adoro",
+    "livello": 5,
+    "situazione": 3,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "kowai",
+    "kana": "こわい",
+    "significato": "che paura",
+    "livello": 5,
+    "situazione": 1,
+    "pacchetto": "anime"
+  },
+  {
+    "romaji": "doki doki",
+    "kana": "どきどき",
+    "significato": "il cuore che batte forte (emozione, ansia)",
+    "livello": 2,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "waku waku",
+    "kana": "わくわく",
+    "significato": "fremere di eccitazione",
+    "livello": 2,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "kira kira",
+    "kana": "きらきら",
+    "significato": "scintillante, luccicante",
+    "livello": 2,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "niko niko",
+    "kana": "にこにこ",
+    "significato": "sorridere allegramente",
+    "livello": 2,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "shiin",
+    "kana": "しーん",
+    "significato": "silenzio assoluto",
+    "livello": 2,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "fuwa fuwa",
+    "kana": "ふわふわ",
+    "significato": "soffice, leggero",
+    "livello": 3,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "zawa zawa",
+    "kana": "ざわざわ",
+    "significato": "brusio, mormorio della folla",
+    "livello": 3,
+    "situazione": null,
+    "pacchetto": "suoni"
+  },
+  {
+    "romaji": "pera pera",
+    "kana": "ぺらぺら",
+    "significato": "(parlare) con scioltezza",
+    "livello": 3,
+    "situazione": null,
+    "pacchetto": "suoni"
+  }
+]
