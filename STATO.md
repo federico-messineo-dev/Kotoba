@@ -33,6 +33,12 @@ Build simulatore e device **BUILD SUCCEEDED**, **99 test in 22 suite**, P0 **11/
 6. Impostazioni → Prova connessione con DeepSeek; con FreeLLMAPI solo se il router è avviato e raggiungibile.
 7. Chat, Storie, Diario, Radio: “Concludi” deve mostrare il riepilogo.
 
+## Repository
+
+- Primo push su GitHub: `https://github.com/federico-messineo-dev/Kotoba` (pubblico, branch `main`, commit `83e1896`).
+- `README.md` descrive l'app per chi arriva; `.gitignore` esclude `.build*`, `DerivedData`, `xcuserdata`.
+- Version bump a 0.10 (build 10) in `project.yml`; le licenze OFL dei quattro font sono in `Kotoba/Resources/Fonts/`.
+
 ## Blocchi
 
 - Profilo gratuito: scade tra 7 giorni (reinstallare da Xcode resetta il conteggio).
